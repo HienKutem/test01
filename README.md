@@ -27,7 +27,6 @@ No SSH or Wi-Fi credentials, build objects, logs, or device-specific network pro
 Install the compiler and matching kernel headers first, then:
 
 ```sh
-tar -xJf rtl8723as-rk3229-linux-6.18-source.tar.xz
 mkdir rtl8723as-rk3229-linux-6.18
 tar -xJf rtl8723as-rk3229-linux-6.18-source.tar.xz -C rtl8723as-rk3229-linux-6.18
 cd rtl8723as-rk3229-linux-6.18
